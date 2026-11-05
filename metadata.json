@@ -1,0 +1,6 @@
+{
+  "name": "MEDFLOW — AI-Assisted Hospital Management System",
+  "description": "A complete full-stack AI-assisted hospital management system prototype with triage, queue optimization, role-based workflows, and resource tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
